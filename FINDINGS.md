@@ -6,7 +6,7 @@
 
 **Status:** Working paper — methodology validated, results pending full evaluation runs.
 
-**Authors:** [Your name here]
+**Authors:** Sam Anmol, CTO @ Aonxi
 
 **Date:** March 2026
 
